@@ -1,12 +1,13 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component } from '@angular/core';
+import { RouterOutlet, RouterModule} from '@angular/router';
+import { SearchBarComponent } from './search-bar/search-bar'
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [RouterOutlet, RouterModule, SearchBarComponent],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
-export class App {
-  protected readonly title = signal('APPDEV1_MG_SEARCH');
+export class AppComponent {
+  title = 'APPDEV1_MG_SEARCH';
 }

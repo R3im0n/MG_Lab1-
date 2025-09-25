@@ -1,0 +1,8 @@
+<div class="search-container" style="align-items: center">
+    <input type="text" placeholder="Search..." (keyup)="onSearch($event)" />
+    <button class="btn btn-light">Search</button>
+    <div *ngFor="let item of filteredResults">
+      <h3>{{ item.name }}</h3>
+      <a>{{ item.details }}</a>
+    </div>
+  </div>
